@@ -8,6 +8,7 @@
     "optimizations.FastMathMixin"
   ],
   "client": [
+    "optimizations.LeafCullingMixin",
     "optimizations.BlockEntityCullingMixin",
     "optimizations.EntityCullingMixin",
     "optimizations.ParticleCullingMixin",
