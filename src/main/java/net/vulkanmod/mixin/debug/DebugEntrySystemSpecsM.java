@@ -39,7 +39,8 @@ public class DebugEntrySystemSpecsM {
                         ),
                         gpuDevice.getRenderer(),
                         String.format(Locale.ROOT, "%s %s", gpuDevice.getBackendName(), gpuDevice.getVersion()),
-                        String.format(Locale.ROOT, "VulkanMod %s", Initializer.getVersion())
+                        String.format(Locale.ROOT, "\u00a7d\u00a7lNaminius Renderer \u00a7r\u00a75(%s)", Initializer.getVersion()),
+                        "\u00a75Engine: \u00a7dVulkan + FastMath + Culling + AI"
                 )
         );
 
