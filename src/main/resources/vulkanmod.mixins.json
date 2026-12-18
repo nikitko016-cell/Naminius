@@ -6,8 +6,11 @@
   "plugin": "net.vulkanmod.mixin.MixinPlugin",
   "mixins": [
     "optimizations.FastMathMixin",
-    "optimizations.FastTickMixin"
+    "optimizations.FastTickMixin",
+    "optimizations.MemoryPoolMixin",
+    "optimizations.ItemMergeMixin"
   ],
+
   "client": [
     "optimizations.LeafCullingMixin",
     "optimizations.BlockEntityCullingMixin",
