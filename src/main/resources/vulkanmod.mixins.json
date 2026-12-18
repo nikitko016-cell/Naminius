@@ -8,6 +8,7 @@
     "optimizations.FastMathMixin"
   ],
   "client": [
+    "optimizations.EntityCullingMixin",
     "optimizations.ParticleCullingMixin",
     "window.ScreenManagerMixin",
     "window.WindowMixin",
