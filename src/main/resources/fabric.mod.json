@@ -3,10 +3,10 @@
   "id": "vulkanmod",
   "version": "${version}",
 
-  "name": "VulkanMod",
+  "name": "Naminius",
   "description": "Bring Vulkan to Minecraft!",
   "authors": [
-    "Collateral"
+    "Egorik_pomidorik"
   ],
   "contact": {
     "homepage": "",
