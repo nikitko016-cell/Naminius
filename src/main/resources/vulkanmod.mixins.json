@@ -6,7 +6,6 @@
   "plugin": "net.vulkanmod.mixin.MixinPlugin",
   "mixins": [
     "optimizations.FastTickMixin",
-    "optimizations.MemoryPoolMixin",
     "optimizations.ItemMergeMixin"
   ],
 
