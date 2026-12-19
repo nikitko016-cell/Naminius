@@ -16,6 +16,7 @@
   "icon": "assets/vulkanmod/vlogo.png",
 
   "environment": "client",
+  "accessWidener": "vulkanmod.accesswidener",
   "mixins": [
     "vulkanmod.mixins.json"
   ],
