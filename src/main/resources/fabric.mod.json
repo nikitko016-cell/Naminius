@@ -1,36 +1,27 @@
 {
   "schemaVersion": 1,
-  "id": "vulkanmod",
+  "id": "naminius",
   "version": "${version}",
 
   "name": "Naminius",
-  "description": "Bring Vulkan to Minecraft!",
+  "description": "High-performance Minecraft optimization mod!",
   "authors": [
-    "Egorik_pomidorik"
+    "Egorik_Pomidorik"
   ],
   "contact": {
     "homepage": "",
-    "sources": "https://github.com/xCollateral/VulkanMod"
+    "sources": "https://github.com"
   },
 
   "icon": "assets/vulkanmod/vlogo.png",
 
   "environment": "client",
-  "entrypoints": {
-    "client": [
-      "net.vulkanmod.Initializer"
-    ]
-  },
   "mixins": [
     "vulkanmod.mixins.json"
   ],
-  "accessWidener" : "vulkanmod.accesswidener",
 
   "depends": {
     "fabricloader": ">=0.14.14",
     "minecraft": "1.21.11"
-  },
-  "custom": {
-    "fabric-renderer-api-v1:contains_renderer": true
   }
 }
